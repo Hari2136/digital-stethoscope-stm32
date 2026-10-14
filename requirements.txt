@@ -1,0 +1,10 @@
+flask
+numpy
+scipy
+pandas
+pywavelets
+scikit-learn
+joblib
+pyserial
+matplotlib
+soundfile
